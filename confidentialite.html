@@ -11,23 +11,38 @@
 </head>
 <body>
   <h1>Règles de confidentialité de Fynn</h1>
-  <p>Dernière mise à jour : 25 septembre 2026.</p>
+  <p>Dernière mise à jour : 4 novembre 2026.</p>
 
   <h2>Utilisateur</h2>
   <p>Fynn est utilisé par une seule personne : son auteur. Il n'est pas proposé à d'autres utilisateurs.</p>
 
-  <h2>Données consultées</h2>
-  <p>Avec l'autorisation explicite de son auteur, Fynn accède en lecture seule à son agenda Google (événements, anniversaires des contacts, jours fériés). Fynn ne peut ni créer, ni modifier, ni supprimer d'événement.</p>
+  <h2>Données Google consultées</h2>
+  <p>Avec l'autorisation explicite de son auteur, Fynn accède aux données suivantes de son compte Google :</p>
+  <ul>
+    <li><strong>Google Agenda</strong> : lecture des événements (rendez-vous, anniversaires des contacts, jours fériés) ; création d'événements à la demande de l'auteur ; modification uniquement des événements créés par Fynn ; réponse à une invitation uniquement après une demande ou un clic de l'auteur. Pour un agenda partagé en disponibilités seulement, Fynn ne voit que les créneaux occupés, sans aucun détail.</li>
+    <li><strong>Google Tasks</strong> : lecture, ajout, modification et marquage des tâches comme faites, à la demande de l'auteur. Une tâche n'est supprimée que pour annuler un ajout fait par Fynn lui-même.</li>
+    <li><strong>Gmail</strong> : lecture seule. Fynn n'envoie, ne modifie, ne déplace et ne supprime aucun e-mail.</li>
+  </ul>
 
   <h2>Utilisation des données</h2>
-  <p>Ces données servent uniquement à répondre aux questions de l'auteur sur son emploi du temps et à lui préparer un résumé de ses journées. Pour rédiger ces réponses, le contenu des événements concernés est transmis ponctuellement à un service d'intelligence artificielle (API Claude d'Anthropic), qui ne l'utilise que pour produire la réponse demandée.</p>
+  <p>Ces données servent uniquement à l'auteur : répondre à ses questions, lui préparer un résumé de ses journées, lui signaler les e-mails importants, trier les e-mails qui attendent une réponse et lui proposer des brouillons (jamais envoyés), suivre ses colis, calculer ses heures de départ.</p>
+
+  <h2>Services tiers</h2>
+  <p>Pour fonctionner, Fynn transmet ponctuellement le strict nécessaire aux services suivants, qui ne l'utilisent que pour produire le résultat demandé :</p>
+  <ul>
+    <li><strong>Anthropic (API Claude)</strong> : le contenu nécessaire pour rédiger une réponse, un résumé ou un tri (événements, e-mails concernés, messages de l'auteur).</li>
+    <li><strong>OpenAI</strong> : les messages vocaux de l'auteur, pour les transcrire, et les textes de réponse à lire à voix haute.</li>
+    <li><strong>Telegram</strong> : la messagerie par laquelle l'auteur échange avec Fynn ; les réponses peuvent contenir des informations d'agenda, des objets ou des résumés d'e-mails.</li>
+    <li><strong>Ship24</strong> : uniquement des numéros de suivi de colis, extraits des e-mails par le programme.</li>
+    <li><strong>Île-de-France Mobilités (PRIM)</strong> : le lieu d'un rendez-vous, pour calculer un trajet en transports en commun.</li>
+  </ul>
 
   <h2>Stockage et partage</h2>
-  <p>L'autorisation d'accès est conservée uniquement sur l'ordinateur personnel de l'auteur. Les données de l'agenda ne sont ni stockées sur un serveur tiers, ni vendues, ni partagées, ni utilisées à des fins publicitaires.</p>
+  <p>Les autorisations d'accès et les données de fonctionnement de Fynn sont conservées uniquement sur l'ordinateur personnel de l'auteur. Fynn n'a pas de serveur propre. Les données ne sont ni vendues, ni partagées au-delà des services ci-dessus, ni utilisées à des fins publicitaires, ni utilisées par Fynn pour entraîner un modèle d'intelligence artificielle.</p>
   <p>L'utilisation des informations reçues des API Google respecte les <a href="https://developers.google.com/terms/api-services-user-data-policy">règles relatives aux données utilisateur des services d'API Google</a>, y compris les exigences d'utilisation limitée.</p>
 
   <h2>Révocation</h2>
-  <p>L'accès peut être retiré à tout moment depuis les paramètres de sécurité du compte Google (Applications tierces ayant accès à votre compte).</p>
+  <p>L'accès peut être retiré à tout moment depuis les paramètres de sécurité du compte Google (Applications associées).</p>
 
   <p><a href="index.html">Retour à l'accueil</a></p>
 </body>
